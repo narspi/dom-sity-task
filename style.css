@@ -1,0 +1,856 @@
+/*! modern-normalize v3.0.1 | MIT License | https://github.com/sindresorhus/modern-normalize */
+
+/*
+Document
+========
+*/
+
+/**
+Use a better box model (opinionated).
+*/
+
+*,
+::before,
+::after {
+    box-sizing: border-box;
+}
+
+/**
+1. Improve consistency of default fonts in all browsers. (https://github.com/sindresorhus/modern-normalize/issues/3)
+2. Correct the line height in all browsers.
+3. Prevent adjustments of font size after orientation changes in iOS.
+4. Use a more readable tab size (opinionated).
+*/
+
+html {
+    font-family:
+        system-ui,
+        'Segoe UI',
+        Roboto,
+        Helvetica,
+        Arial,
+        sans-serif,
+        'Apple Color Emoji',
+        'Segoe UI Emoji';
+    /* 1 */
+    line-height: 1.15;
+    /* 2 */
+    -webkit-text-size-adjust: 100%;
+    /* 3 */
+    tab-size: 4;
+    /* 4 */
+}
+
+/*
+Sections
+========
+*/
+
+/**
+Remove the margin in all browsers.
+*/
+
+body {
+    margin: 0;
+}
+
+/*
+Text-level semantics
+====================
+*/
+
+/**
+Add the correct font weight in Chrome and Safari.
+*/
+
+b,
+strong {
+    font-weight: bolder;
+}
+
+/**
+1. Improve consistency of default fonts in all browsers. (https://github.com/sindresorhus/modern-normalize/issues/3)
+2. Correct the odd 'em' font sizing in all browsers.
+*/
+
+code,
+kbd,
+samp,
+pre {
+    font-family:
+        ui-monospace,
+        SFMono-Regular,
+        Consolas,
+        'Liberation Mono',
+        Menlo,
+        monospace;
+    /* 1 */
+    font-size: 1em;
+    /* 2 */
+}
+
+/**
+Add the correct font size in all browsers.
+*/
+
+small {
+    font-size: 80%;
+}
+
+/**
+Prevent 'sub' and 'sup' elements from affecting the line height in all browsers.
+*/
+
+sub,
+sup {
+    font-size: 75%;
+    line-height: 0;
+    position: relative;
+    vertical-align: baseline;
+}
+
+sub {
+    bottom: -0.25em;
+}
+
+sup {
+    top: -0.5em;
+}
+
+/*
+Tabular data
+============
+*/
+
+/**
+Correct table border color inheritance in Chrome and Safari. (https://issues.chromium.org/issues/40615503, https://bugs.webkit.org/show_bug.cgi?id=195016)
+*/
+
+table {
+    border-color: currentcolor;
+}
+
+/*
+Forms
+=====
+*/
+
+/**
+1. Change the font styles in all browsers.
+2. Remove the margin in Firefox and Safari.
+*/
+
+button,
+input,
+optgroup,
+select,
+textarea {
+    font-family: inherit;
+    /* 1 */
+    font-size: 100%;
+    /* 1 */
+    line-height: 1.15;
+    /* 1 */
+    margin: 0;
+    /* 2 */
+}
+
+/**
+Correct the inability to style clickable types in iOS and Safari.
+*/
+
+button,
+[type='button'],
+[type='reset'],
+[type='submit'] {
+    -webkit-appearance: button;
+}
+
+/**
+Remove the padding so developers are not caught out when they zero out 'fieldset' elements in all browsers.
+*/
+
+legend {
+    padding: 0;
+}
+
+/**
+Add the correct vertical alignment in Chrome and Firefox.
+*/
+
+progress {
+    vertical-align: baseline;
+}
+
+/**
+Correct the cursor style of increment and decrement buttons in Safari.
+*/
+
+::-webkit-inner-spin-button,
+::-webkit-outer-spin-button {
+    height: auto;
+}
+
+/**
+1. Correct the odd appearance in Chrome and Safari.
+2. Correct the outline style in Safari.
+*/
+
+[type='search'] {
+    -webkit-appearance: textfield;
+    /* 1 */
+    outline-offset: -2px;
+    /* 2 */
+}
+
+/**
+Remove the inner padding in Chrome and Safari on macOS.
+*/
+
+::-webkit-search-decoration {
+    -webkit-appearance: none;
+}
+
+/**
+1. Correct the inability to style clickable types in iOS and Safari.
+2. Change font properties to 'inherit' in Safari.
+*/
+
+::-webkit-file-upload-button {
+    -webkit-appearance: button;
+    /* 1 */
+    font: inherit;
+    /* 2 */
+}
+
+/*
+Interactive
+===========
+*/
+
+/*
+Add the correct display in Chrome and Safari.
+*/
+
+summary {
+    display: list-item;
+}
+
+
+/*
+МОИ СТИЛИ
+*/
+
+body {
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.container {
+    max-width: 1920px;
+    margin: 0 auto;
+    padding: 0 70px;
+}
+
+.title {
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 48px;
+    color: #2D2D2D;
+    margin: 0px;
+    text-align: center;
+}
+
+.header {
+    background-color: #2D2D2D;
+    color: #fff;
+    padding: 21px 0;
+    border-radius: 0 0 40px 40px;
+}
+
+.header__inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo {
+    color: inherit;
+    text-decoration: none;
+    font-size: 32px;
+}
+
+.logo:hover {
+    color: #C0C0C0;
+}
+
+.nav ul {
+    padding-left: 0;
+    margin: 0;
+    list-style: none;
+    display: flex;
+    gap: 60px;
+}
+
+.nav a {
+    color: inherit;
+    text-decoration: none;
+    font-size: 24px;
+}
+
+.nav a:hover {
+    color: #C0C0C0;
+}
+
+.header__contacts {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.header__tg {
+    display: block;
+    line-height: 1;
+    width: 40px;
+    height: 40px;
+    text-decoration: none;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+    background-image: url("./tg.svg");
+}
+
+.header__phone {
+    text-decoration: none;
+    color: inherit;
+    font-size: 32px;
+}
+
+.header__phone:hover {
+    color: #C0C0C0;
+}
+
+.burger,
+.menu-close {
+    background-color: transparent;
+    padding: 0;
+    border: none;
+    display: none;
+    line-height: 1;
+}
+
+.burger svg,
+.menu-close svg {
+    display: block;
+    line-height: 1;
+
+}
+
+.footer {
+    background-color: #2D2D2D;
+    color: #fff;
+    padding: 80px 0;
+    border-radius: 40px 40px 0 0;
+}
+
+.footer__copy {
+    text-align: center;
+    font-size: 32px;
+    margin: 0;
+}
+
+.footer__company {
+    font-size: 24px;
+    margin: 20px 0 40px;
+    text-align: center;
+}
+
+.footer__menu {
+    padding-left: 0;
+    margin: 0;
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.footer__menu a {
+    color: #808080;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+.footer__menu a:hover {
+    text-decoration: underline;
+}
+
+.footer__menu li+li::before {
+    content: "|";
+    display: inline-block;
+    margin: 0 5px;
+    color: #808080;
+}
+
+.top {
+    margin-bottom: 97px;
+}
+
+.top__title {
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 80px;
+    color: #2D2D2D;
+    margin: 0px;
+}
+
+.top__descr {
+    color: #2D2D2D;
+    font-size: 32px;
+    margin: 40px 0;
+    max-width: 700px;
+}
+
+.top__btn {
+    background-color: #FF6600;
+    padding: 21px;
+    color: #fff;
+    border: none;
+    border-radius: 20px;
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 24px;
+    max-width: 800px;
+}
+
+.top__list {
+    display: flex;
+    align-items: center;
+    padding-left: 0;
+    list-style: none;
+    margin: 0;
+}
+
+.top__list li {
+    width: 100%;
+    padding: 32px 14px;
+    text-align: center;
+    font-size: 20px;
+}
+
+.top__content {
+    display: flex;
+    gap: 128px;
+    padding: 100px 0;
+}
+
+.top__pic {
+    flex-grow: 1;
+    position: relative;
+}
+
+.top__pic::before,
+.top__pic::after {
+    content: "";
+    width: 62px;
+    height: 62px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+    background: url("./star.svg");
+    position: absolute;
+}
+
+.top__pic::before {
+    bottom: 28px;
+    left: -29px;
+}
+
+.top__pic::after {
+    top: 19px;
+    right: -33px;
+}
+
+.lids {
+    padding: 60px 0;
+}
+
+.lids__items {
+    margin-top: 40px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+}
+
+.lids__item {
+    min-width: 0;
+    padding: 60px 37% 60px 0;
+    background-image: url("./decor.jpg");
+    background-repeat: no-repeat;
+    background-size: 37% auto;
+    background-position: bottom right;
+}
+
+.lids__title {
+    font-size: 32px;
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    margin: 0;
+    width: fit-content;
+}
+
+.lids__title::after {
+    content: "";
+    display: inline-block;
+    width: 44px;
+    height: 44px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+    background-image: url("./star.svg");
+}
+
+.lids__descr {
+    font-size: 24px;
+    color: #808080;
+    margin: 20px 0 0;
+}
+
+/* Large desktop */
+@media (max-width: 1600px) {
+    .container {
+        max-width: 1440px;
+        padding: 0 60px;
+    }
+
+    .top__title {
+        font-size: 72px;
+    }
+
+    .lids__item {
+        padding: 50px 32% 50px 0;
+        background-image: 32% auto;
+    }
+}
+
+/* Desktop */
+@media (max-width: 1280px) {
+    .container {
+        max-width: 1200px;
+        padding: 0 40px;
+    }
+
+    .title {
+        font-size: 42px;
+    }
+
+    .nav {
+        display: none;
+        position: fixed;
+        top: 0;
+        right: 0;
+        width: 220px;
+        background-color: #FF6600;
+        height: 100%;
+        z-index: 2;
+        overflow: auto;
+    }
+
+    .nav ul {
+        flex-direction: column;
+        padding: 50px 15px 15px;
+        gap: 15px;
+    }
+
+    .nav.open {
+        display: block;
+    }
+
+    .burger,
+    .menu-close {
+        display: block;
+    }
+
+    .menu-close {
+        position: absolute;
+        top: 20px;
+        right: 15px;
+    }
+
+    .header__contacts {
+        margin-left: auto;
+    }
+
+    .header__phone {
+        font-size: 24px;
+    }
+
+    .header__tg {
+        width: 32px;
+        height: 32px;
+    }
+
+    .footer {
+        padding-bottom: 50px;
+    }
+
+    .footer__copy {
+        font-size: 24px;
+    }
+
+    .footer__company {
+        font-size: 16px;
+        margin: 20px 0;
+    }
+
+    .footer__menu a {
+        font-size: 16px;
+    }
+
+    .top__content {
+        gap: 50px;
+        padding: 50px 0;
+    }
+
+    .top__title {
+        font-size: 64px;
+    }
+
+    .top__descr {
+        font-size: 24px;
+        max-width: 500px;
+    }
+
+    .top__btn {
+        max-width: 500px;
+    }
+
+    .top__list {
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+
+    .top__list li {
+        width: 33%;
+        padding: 14px;
+    }
+
+    .lids__items {
+        gap: 40px;
+    }
+
+    .lids__item {
+        padding: 0 0 50px;
+        background-image: none;
+    }
+
+    .lids__title {
+        font-size: 28px;
+        gap: 24px;
+    }
+
+    .lids__title::after {
+        width: 38px;
+        height: 38px;
+    }
+
+    .lids__descr {
+        font-size: 20px;
+    }
+}
+
+/* Laptop */
+@media (max-width: 1024px) {
+    .container {
+        max-width: 960px;
+        padding: 0 32px;
+    }
+
+    .title {
+        font-size: 36px;
+    }
+
+    .top {
+        margin-bottom: 0;
+    }
+
+    .top__intro {
+        margin: auto;
+    }
+
+    .top__title {
+        font-size: 52px;
+        text-align: center;
+    }
+
+    .top__descr {
+        text-align: center;
+    }
+
+    .top__list li {
+        font-size: 16px;
+    }
+
+    .top__pic {
+        display: none;
+    }
+
+    .lids__items {
+        grid-template-columns: 1fr;
+        gap: 32px;
+        max-width: 700px;
+        margin: auto;
+    }
+
+    .lids__item {
+        padding: 40px 0 0 0;
+    }
+
+    .lids__title {
+        font-size: 26px;
+    }
+
+    .lids__descr {
+        font-size: 18px;
+    }
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+    .container {
+        max-width: 100%;
+        padding: 0 24px;
+    }
+
+    .title {
+        font-size: 28px;
+    }
+
+    .footer__copy {
+        font-size: 16px;
+    }
+
+    .footer__company {
+        font-size: 12px;
+    }
+
+    .footer__menu a {
+        font-size: 12px;
+    }
+
+    .top__content {
+        padding: 24px 0;
+    }
+
+    .top__title {
+        font-size: 40px;
+    }
+
+    .top__list li {
+        width: 50%;
+    }
+
+    .top__descr {
+        font-size: 18px;
+        max-width: 300px;
+        margin: 20px auto;
+    }
+
+    .top__btn {
+        font-size: 16px;
+    }
+
+    .lids {
+        padding: 40px 0;
+    }
+
+    .lids__items {
+        margin-top: 32px;
+    }
+
+    .lids__item {
+        padding: 0;
+    }
+
+    .lids__title {
+        font-size: 22px;
+        gap: 5px;
+        margin: auto;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .lids__title::after {
+        width: 32px;
+        height: 32px;
+    }
+
+    .lids__descr {
+        font-size: 16px;
+        text-align: center;
+    }
+
+
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+    .container {
+        padding: 0 16px;
+    }
+
+    .title {
+        font-size: 24px;
+    }
+
+    .header__phone {
+        font-size: 16px;
+    }
+
+    .header__tg {
+        width: 24px;
+        height: 24px;
+    }
+
+    .logo {
+        font-size: 24px;
+    }
+
+    .nav a {
+        font-size: 16px;
+    }
+
+    .footer {
+        padding-bottom: 30px;
+    }
+
+    .footer__menu {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .footer__menu li+li::before {
+        display: none;
+    }
+
+    .top__title {
+        font-size: 32px;
+    }
+
+    .top__list li {
+        width: 100%;
+    }
+
+    .lids__title {
+        font-size: 22px;
+    }
+}
